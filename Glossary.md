@@ -60,85 +60,23 @@ The purpose of this page is to define common terms used in the Ocean Ecosystem:
 |<h4 id="bonding-curve">Bonding Curve</h4>|A function: the price of drops of X (in Ocean tokens) as a function of the current supply of drops of X. This is the main relation in a Curation Market.|
 |<h4 id="token-curated-registry-tcr">Token Curated Registry (TCR)</h4>|A decentralized list, with incentives by existing list participants to maintain the list.|
 |<h4 id="actors-registry">Actors Registry</h4>|A TCR in Ocean that maintains a list of actors. This is how Ocean handles basic identity while remaining permissionless.|
-
-### 
-
-### Keeper
-A decentralised node in the Ocean Network that maintains the state of the Blockchain and implements the Ocean Protocol core API.
-
-### ProtoKeeper
-Initial implementation of the Keeper node that provides a working implementation of the Ocean Protocol but does not offer full blockchain / proof capabilities. 
-
-As such, it is suitable for use in a centralised / trusted environment but not for use via untrusted peers.
-
-### Service
-Generic name for functionality that is offered by Providers to Consumers on the Ocean Network and can be accessed via the Ocean Protocol.
-
-### Data Asset
-An asset that consists of pure data - typically a data set stored in a structured machine readable format.
-
-### Operation
-A data service that represents a transformation that can be applied to other services. 
-
-In general, the invocation of an operation can be considered as a Tuple of the form:  
-   (operation asset1 asset2 …… assetN)
-
-Typically this would be used to implement compute operations on data assets (e.g. mashup algorithms, machine learning on private data, Data cleaning operations, anonymisation algorithms etc.)
-
-### Ocean Network
-The common substrate for data services that enables the operation of the Ocean Protocol.
-
-### Ocean Protocol
-The common set of API and standards that enables interoperable access to Services over the Ocean Network. The Ocean Protocol is implemented first and foremost by Keepers, delegating to Providers and Marketplaces as required.
-
-### Service Agreement
-A record of a contract created between consumers and providers regarding the provision of Services. The service agreement is enforced by the Keeper nodes and performance may be verified as necessary.
-
-### Proof
-A payload of data created by a provider to prove that a Service has been delivered in fulfillment of a Service Agreement.
-
-Proofs may take different forms depending on the particular service and level of proof offered, likely forms are:
-* A trusted (signed) receipt
-* A cryptographic proof of service delivery				
-
-### Sprint
-Terminology used for specific thematic data projects conducted by Ocean partners in collaboration with governments (initially Singapore).
-
-These typically include:
-* Definition of use cases
-* Onboarding of additional partners / data providers
-* Data science work
-* Development of trusted data framework
-* Regulatory review
-* Prototype / Proof of concept Ocean implementation (using demonstration code or ProtoKeepers etc. as needed)   
-* Regulatory oversight of the technical platform and running of the use case on the platform - Sandbox
-
-### Data Hub
-Backend infrastructure that connects >1 services related to data. Services may include: source, ingestion, processing, persistence, consumption, discovery, governance
-
-### Enterprise Data Hub (EDH)
-A data hub running centralized, inside an enterprise.
-
-### Decentralised Data Hub (DDH)
-A data hub running as a public service network, i.e. blockchain-based. Ocean is a DDH.
-
-### Data pipeline
-A data pipeline orchestrates services in data hub.
-
-### Adapter
-A component (plug-in) that enables an Ocean Node to provide specific data services (e.g. S3 storage, compute).
-
-### Bridge
-A technology that bridges Ocean public service network to another service network, which may be centralized or decentralized. 
-
-### Value/liquidity adapter
-An adapter used to help pay for network services, by exchanging Ocean tokens with the network’s native token. E.g. with Infura or Interledger.
-
-### State/data adapter
-An adapter which links the proof that a service has been handled. E.g. with PolkaDot for state, TrueBit for proofs, IPLD for data.
-
-### Actor
-An entity registered on the Ocean Network that is able to perform actions using the Ocean Protocol.
-
-### Contract
-Formally is “A legal document that states and explains a formal agreement between two different people or groups, or the agreement itself”. In Ocean is a document that details the formal agreement between different parties (usually publisher, provider, consumer, marketplace) and the conditions applying.
+|<h4 id="keeper">Keeper</h4>|A decentralised node in the Ocean Network that maintains the state of the Blockchain and implements the Ocean Protocol core API.|
+|<h4 id="protokeeper">ProtoKeeper</h4>|Initial implementation of the Keeper node that provides a working implementation of the Ocean Protocol but does not offer full blockchain / proof capabilities.<br /><br />As such, it is suitable for use in a centralised / trusted environment but not for use via untrusted peers.|
+|<h4 id="service">Service</h4>|Generic name for functionality that is offered by Providers to Consumers on the Ocean Network and can be accessed via the Ocean Protocol.|
+|<h4 id="data-asset">Data Asset</h4>|An asset that consists of pure data - typically a data set stored in a structured machine readable format.|
+|<h4 id="operation">Operation</h4>|A data service that represents a transformation that can be applied to other services. <br /><br />In general, the invocation of an operation can be considered as a Tuple of the form:<br />(operation asset1 asset2 …… assetN) <br /><br />Typically this would be used to implement compute operations on data assets (e.g. mashup algorithms, machine learning on private data, Data cleaning operations, anonymisation algorithms etc.)|
+|<h4 id="ocean-network">Ocean Network</h4>|The common substrate for data services that enables the operation of the Ocean Protocol.|
+|<h4 id="ocean-protocol">Ocean Protocol</h4>|The common set of API and standards that enables interoperable access to Services over the Ocean Network. The Ocean Protocol is implemented first and foremost by Keepers, delegating to Providers and Marketplaces as required.|
+|<h4 id="service-agreement">Service Agreement|A record of a contract created between consumers and providers regarding the provision of Services. The service agreement is enforced by the Keeper nodes and performance may be verified as necessary.|
+|<h4 id="proof">Proof</h4>|A payload of data created by a provider to prove that a Service has been delivered in fulfillment of a Service Agreement. <br /><br />Proofs may take different forms depending on the particular service and level of proof offered, likely forms are: <br /> - A trusted (signed) receipt <br />- A cryptographic proof of service delivery|
+|<h4 id="sprint">Sprint</h4>|Terminology used for specific thematic data projects conducted by Ocean partners in collaboration with governments (initially Singapore). <br /><br />These typically include: <br /> - Definition of use cases <br /> - Onboarding of additional partners / data providers <br /> - Data science work <br /> - Development of trusted data framework <br /> - Regulatory review <br /> - Prototype / Proof of concept Ocean implementation (using demonstration code or ProtoKeepers etc. as needed) <br /> - Regulatory oversight of the technical platform and running of the use case on the platform - Sandbox|
+|<h4 id="data-hub">Data Hub</h4>|Backend infrastructure that connects >1 services related to data. Services may include: source, ingestion, processing, persistence, consumption, discovery, governance|
+|<h4 id="enterprise-data-hub-edh">Enterprise Data Hub (EDH)</h4>|A data hub running centralized, inside an enterprise.|
+|<h4 id="decentralised-data-hub-ddh">Decentralised Data Hub (DDH)</h4>|A data hub running as a public service network, i.e. blockchain-based. Ocean is a DDH.|
+|<h4 id="data-pipeline">Data pipeline</h4>|A data pipeline orchestrates services in data hub.|
+|<h4 id="adapter">Adapter</h4>|A component (plug-in) that enables an Ocean Node to provide specific data services (e.g. S3 storage, compute).|
+|<h4 id="bridge">Bridge</h4>|A technology that bridges Ocean public service network to another service network, which may be centralized or decentralized.|
+|<h4 id="valueliquidity-adapter">Value/liquidity adapter</h4>|An adapter used to help pay for network services, by exchanging Ocean tokens with the network’s native token. E.g. with Infura or Interledger.|
+|<h4 id="statedata-adapter">State/data adapter</h4>|An adapter which links the proof that a service has been handled. E.g. with PolkaDot for state, TrueBit for proofs, IPLD for data.|
+|<h4 id="actor">Actor</h4>|An entity registered on the Ocean Network that is able to perform actions using the Ocean Protocol.|
+|<h4 id="contract">Contract</h4>|Formally is “A legal document that states and explains a formal agreement between two different people or groups, or the agreement itself”. In Ocean is a document that details the formal agreement between different parties (usually publisher, provider, consumer, marketplace) and the conditions applying.|
