@@ -40,75 +40,28 @@ The purpose of this page is to define common terms used in the Ocean Ecosystem:
 [Contract](#contract)  
 
 
+|Term|Definition|
+|-----------------------|--------------|
+|<h4 id="publisher-role">Publisher (Role)</h4>|An individual or organisation that makes data available on the Ocean Network. In many cases this will also be the Data Owner.|
+|<h4 id="data-owner">Data Owner (Role)</h4>|Data Owners are the original proprietor and purveyor of the data asset. They legally own the data intellectual property (IP) and can facilitate usage of their data assets when compliant with regulations.|
+|<h4 id="provider-role">Provider (Role)</h4>|An individual or organisation that makes data services available to others on the Ocean Network. <br /><br />Example includes: <br /> - Data asset providers (may also be the Publisher) <br /> - Compute providers <br /> - Machine learning algorithm providers|
+|<h4 id="data-masher-role">Data Masher (Role)</h4>|An individual or organisation that provides a value-added service to the network by performing data cleansing, transformation, and normalization across multiple sets of data, effectively "mashing" data together. <br /><br />The resultsets of the data mash-up operations will be treated as unique data assets for use within Ocean. The metadata stored for such result sets will include the full provenance of the data, including the source datasets and the operations performed.|
+|<h4 id="consumer-role">Consumer (Role)</h4>|An individual or organisation who seeks to make use of data services on the Ocean Network. <br /><br />May interact either: <br /> - Directly with the Ocean Network<br /> - Via a Marketplace or other client tools tools|
+|<h4 id="verifier">Verifier (Role)</h4>|A role performed by individuals or organisations that wish to validate that a Service Agreement has been successfully carried out.|
+|<h4 id="curator-role">Curator (Role)|An individual or organisation that invests stake in the provision of a service. A curator receives (probabilistic) block rewards when a service is accessed, based on their stake. A curator must make the service available when requested, so must also be a Provider.|
+|<h4 id="referrer-role">Referrer (Role)</h4>|An individual or organisation that directs interested consumers to appropriate data sets by any means. May be a participant in a relevant Marketplace, and may also invest stake as a Curator of these assets in order to earn block rewards.|
+|<h4 id="marketplace">Marketplace</h4>|A solution connected to the Ocean Network that enables an market for data services. The marketplace may be specialised to particular industries, groups of companies or types of data.<br /><br />Many marketplaces can co-exist and interoperate using the Ocean Protocol.<br /><br />Key marketplace functions include:<br /> 1. Discovery - The ability to identify, promote, and curate assets or operations within an ecosystem; <br />2. Transactability - The ability to reach transactional Service Agreements between ecosystem stakeholders, facilitated by Tokens; and, <br />3. Verification - The ability to verify that transactions were sufficiently completed.|
+|<h4 id="ocean-token---Ọ">Ocean token - Ọ</h4>|Ocean tokens are the main tokens of the network, the unit for buying/selling services and for block rewards. We denote Ocean tokens as “Ọ”.|
+|<h4 id="drops-of-x---Ḍx">Drops of X - ḌX</h4>|A token measuring the amount of stake that a participant has in dataset/service X. Each dataset/service has its own token. Drops are derivative of Ocean tokens. Drops are denoted in “Ḍ”.|
+|<h4 id="block-rewards-schedule">Block rewards schedule</h4>|The function that describes how many Ocean tokens are minted as block rewards, over time.|
+|<h4 id="block-rewards-function">Block rewards function</h4>|The function that describes how minted Ocean tokens are distributed, based on value added to the system by actors.|
+|<h4 id="curation-market">Curation Market</h4>|A decentralized mechanism for participants to stake on future popularity of an idea/meme/asset; as others stake then the cost to stake goes up; early adopters are rewarded with more stake at lower cost.| 
+|<h4 id="proofed-curation-market-pcm">Proofed Curation Market (PCM)</h4>|A decentralized mechanism for participants to stake on future popularity of an dataset/service; as others stake then the cost to stake goes up; early adopters are rewarded with more stake at lower cost. Additionally, they receive block rewards as a function of their stake if they make that dataset/service available when requested.| 
+|<h4 id="bonding-curve">Bonding Curve</h4>|A function: the price of drops of X (in Ocean tokens) as a function of the current supply of drops of X. This is the main relation in a Curation Market.|
+|<h4 id="token-curated-registry-tcr">Token Curated Registry (TCR)</h4>|A decentralized list, with incentives by existing list participants to maintain the list.|
+|<h4 id="actors-registry">Actors Registry</h4>|A TCR in Ocean that maintains a list of actors. This is how Ocean handles basic identity while remaining permissionless.|
 
-### Publisher (Role)
-An individual or organisation that makes data available on the Ocean Network. In many cases this will also be the Data Owner.
-### Data Owner (Role)
-Data Owners are the original proprietor and purveyor of the data asset. They legally own the data intellectual property (IP) and can facilitate usage of their data assets when compliant with regulations.
-### Provider (Role)
-An individual or organisation that makes data services available to others on the Ocean Network.
-
-Example include:
-* Data asset providers (may also be the Publisher)
-* Compute providers
-* Machine learning algorithm providers
-
-### Data Masher (Role)
-An individual or organisation that provides a value-added service to the network by performing data cleansing, transformation, and normalization across multiple sets of data, effectively “mashing” data together. 
-
-The resultsets of the data mash-up operations will be treated as unique data assets for use within Ocean. The metadata stored for such result sets will include the full provenance of the data, including the source datasets and the operations performed.
-
-### Consumer (Role)
-An individual or organisation who seeks to make use of data services on the Ocean Network. 
-
-May interact either:
-* Directly with the Ocean Network 
-* Via a Marketplace or other client tools tools
-
-### Verifier (Role)
-A role performed by individuals or organisations that wish to validate that a Service Agreement has been successfully carried out. 
-
-### Curator (Role)
-An individual or organisation that invests stake in the provision of a service. A curator receives (probabilistic) block rewards when a service is accessed, based on their stake. A curator must make the service available when requested, so must also be a Provider.
-
-### Referrer (Role)
-An individual or organisation that directs interested consumers to appropriate data sets by any means. May be a participant in a relevant Marketplace, and may also invest stake as a Curator of these assets in order to earn block rewards.
-
-### Marketplace
-A solution connected to the Ocean Network that enables an market for data services. The marketplace may be specialised to particular industries, groups of companies or types of data.
-
-Many marketplaces can co-exist and interoperate using the Ocean Protocol.
-
-Key marketplace functions include:
-1. Discovery - The ability to identify, promote, and curate assets or operations within an ecosystem;
-2. Transactability - The ability to reach transactional Service Agreements between ecosystem stakeholders, facilitated by Tokens; and,
-3. Verification - The ability to verify that transactions were sufficiently completed.
-
-### Ocean token - Ọ
-Ocean tokens are the main tokens of the network, the unit for buying/selling services and for block rewards. We denote Ocean tokens as “Ọ”.
-
-### Drops of X - ḌX
-A token measuring the amount of stake that a participant has in dataset/service X. Each dataset/service has its own token. Drops are derivative of Ocean tokens. Drops are denoted in “Ḍ”.
-
-### Block rewards schedule
-The function that describes how many Ocean tokens are minted as block rewards, over time.
-
-### Block rewards function
-The function that describes how minted Ocean tokens are distributed, based on value added to the system by actors.
-
-### Curation Market
-A decentralized mechanism for participants to stake on future popularity of an idea/meme/asset; as others stake then the cost to stake goes up; early adopters are rewarded with more stake at lower cost.
-
-### Proofed Curation Market (PCM)
-A decentralized mechanism for participants to stake on future popularity of an dataset/service; as others stake then the cost to stake goes up; early adopters are rewarded with more stake at lower cost. Additionally, they receive block rewards as a function of their stake if they make that dataset/service available when requested.
-
-### Bonding Curve
-A function: the price of drops of X (in Ocean tokens) as a function of the current supply of drops of X. This is the main relation in a Curation Market.
-### Token Curated Registry (TCR)
-A decentralized list, with incentives by existing list participants to maintain the list.
-
-### Actors Registry
-A TCR in Ocean that maintains a list of actors. This is how Ocean handles basic identity while remaining permissionless.
+### 
 
 ### Keeper
 A decentralised node in the Ocean Network that maintains the state of the Blockchain and implements the Ocean Protocol core API.
